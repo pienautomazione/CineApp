@@ -124,23 +124,6 @@
       },
       {
         "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "15:15"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      },
-      {
-        "city": "Roma",
         "cinema": "Savoy",
         "zone": "Salario",
         "isOV": false,
@@ -153,11 +136,16 @@
           {
             "time": "18:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          },
+          {
+            "time": "21:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
           }
         ],
         "times": [
           "16:15",
-          "18:40"
+          "18:40",
+          "21:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
       },
@@ -169,11 +157,16 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "15:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          },
+          {
             "time": "21:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
           }
         ],
         "times": [
+          "15:00",
           "21:45"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
@@ -186,17 +179,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:10",
+            "time": "13:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "18:30",
+            "time": "16:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "16:10",
-          "18:30"
+          "13:20",
+          "16:10"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -208,14 +201,36 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "13:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
             "time": "20:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
+          "13:20",
           "20:40"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "12:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "12:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
     ]
   },
@@ -320,15 +335,10 @@
           {
             "time": "19:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
-          },
-          {
-            "time": "21:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
           }
         ],
         "times": [
-          "19:40",
-          "21:45"
+          "19:40"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
       },
@@ -346,11 +356,16 @@
           {
             "time": "22:50",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "23:55",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
           "20:00",
-          "22:50"
+          "22:50",
+          "23:55"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -366,13 +381,13 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           },
           {
-            "time": "22:45",
+            "time": "22:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
           "20:00",
-          "22:45"
+          "22:40"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       }
@@ -455,12 +470,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "21:00",
+            "time": "19:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
           }
         ],
         "times": [
-          "21:00"
+          "19:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
       },
@@ -485,6 +500,23 @@
           "21:35"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+      },
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "15:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          }
+        ],
+        "times": [
+          "15:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
       },
       {
         "city": "Roma",
@@ -592,17 +624,27 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:05",
+            "time": "12:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          },
+          {
+            "time": "14:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           },
           {
             "time": "19:05",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          },
+          {
+            "time": "21:05",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
-          "17:05",
-          "19:05"
+          "12:30",
+          "14:30",
+          "19:05",
+          "21:05"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
       },
@@ -855,17 +897,12 @@
           {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "22:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           }
         ],
         "times": [
           "15:00",
           "18:00",
-          "21:00",
-          "22:30"
+          "21:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
       },
@@ -921,6 +958,10 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "10:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
             "time": "16:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
@@ -933,14 +974,20 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
+            "time": "22:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
             "time": "23:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
+          "10:15",
           "16:20",
           "17:10",
           "21:40",
+          "22:20",
           "23:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
@@ -975,7 +1022,15 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
+            "time": "10:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "13:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "16:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           },
           {
@@ -984,7 +1039,9 @@
           }
         ],
         "times": [
-          "16:00",
+          "10:40",
+          "13:20",
+          "16:40",
           "22:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
@@ -1046,6 +1103,14 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "15:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           },
@@ -1055,6 +1120,8 @@
           }
         ],
         "times": [
+          "11:15",
+          "13:00",
           "15:30",
           "17:30"
         ],
@@ -1171,12 +1238,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "19:30",
+            "time": "17:05",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          },
+          {
+            "time": "21:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
-          "19:30"
+          "17:05",
+          "21:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
       },
@@ -1259,11 +1331,11 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
+            "time": "13:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "19:10",
+            "time": "19:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
@@ -1272,8 +1344,8 @@
           }
         ],
         "times": [
-          "16:00",
-          "19:10",
+          "13:30",
+          "19:20",
           "21:50"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
@@ -1285,6 +1357,10 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
+          {
+            "time": "13:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
           {
             "time": "16:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
@@ -1299,6 +1375,7 @@
           }
         ],
         "times": [
+          "13:30",
           "16:00",
           "19:20",
           "21:30"
@@ -1313,17 +1390,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "19:30",
+            "time": "20:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           },
           {
-            "time": "22:00",
+            "time": "22:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           }
         ],
         "times": [
-          "19:30",
-          "22:00"
+          "20:10",
+          "22:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
@@ -1388,16 +1465,11 @@
           {
             "time": "18:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "22:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
           }
         ],
         "times": [
           "16:00",
-          "18:00",
-          "22:00"
+          "18:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
       },
@@ -1415,16 +1487,11 @@
           {
             "time": "20:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
-          },
-          {
-            "time": "22:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
           }
         ],
         "times": [
           "18:00",
-          "20:00",
-          "22:00"
+          "20:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
       },
@@ -1586,17 +1653,12 @@
           {
             "time": "20:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "22:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           }
         ],
         "times": [
           "15:00",
           "17:30",
-          "20:00",
-          "22:45"
+          "20:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
       },
@@ -1674,22 +1736,37 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "10:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "14:05",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "16:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "20:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
             "time": "20:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
             "time": "22:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
-            "time": "23:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
+          "10:20",
+          "14:05",
+          "16:00",
+          "20:20",
           "20:45",
-          "22:30",
-          "23:55"
+          "22:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -1701,6 +1778,14 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "14:05",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
             "time": "16:50",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           },
@@ -1709,14 +1794,16 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           },
           {
-            "time": "23:30",
+            "time": "23:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
+          "11:30",
+          "14:05",
           "16:50",
           "20:10",
-          "23:30"
+          "23:45"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       },
@@ -1732,13 +1819,13 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           },
           {
-            "time": "22:50",
+            "time": "22:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           }
         ],
         "times": [
           "20:50",
-          "22:50"
+          "22:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
@@ -1816,6 +1903,10 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "15:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "17:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           },
@@ -1829,6 +1920,7 @@
           }
         ],
         "times": [
+          "15:30",
           "17:30",
           "19:30",
           "21:35"
@@ -1909,6 +2001,10 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "15:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          },
+          {
             "time": "17:25",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
           },
@@ -1918,6 +2014,7 @@
           }
         ],
         "times": [
+          "15:00",
           "17:25",
           "19:40"
         ],
@@ -2024,17 +2121,22 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "18:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
             "time": "19:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "23:40",
+            "time": "23:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
+          "18:30",
           "19:10",
-          "23:40"
+          "23:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -2050,13 +2152,13 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           },
           {
-            "time": "23:50",
+            "time": "23:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
           "22:10",
-          "23:50"
+          "23:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       },
@@ -2068,17 +2170,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
-          },
-          {
-            "time": "19:35",
+            "time": "19:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           }
         ],
         "times": [
-          "16:20",
-          "19:35"
+          "19:10"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
@@ -2186,11 +2283,16 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "17:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          },
+          {
             "time": "21:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
+          "17:20",
           "21:45"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
@@ -2202,6 +2304,10 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
+          {
+            "time": "12:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
           {
             "time": "15:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
@@ -2220,6 +2326,7 @@
           }
         ],
         "times": [
+          "12:00",
           "15:30",
           "17:30",
           "19:30",
@@ -2321,6 +2428,10 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "10:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
             "time": "16:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
@@ -2334,6 +2445,7 @@
           }
         ],
         "times": [
+          "10:40",
           "16:30",
           "19:00",
           "21:30"
@@ -2348,10 +2460,6 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:40",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
-          },
-          {
             "time": "19:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           },
@@ -2361,7 +2469,6 @@
           }
         ],
         "times": [
-          "16:40",
           "19:00",
           "21:40"
         ],
@@ -2374,6 +2481,14 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
+          {
+            "time": "10:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "13:25",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
           {
             "time": "15:50",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
@@ -2388,6 +2503,8 @@
           }
         ],
         "times": [
+          "10:30",
+          "13:25",
           "15:50",
           "18:15",
           "21:00"
@@ -2406,7 +2523,7 @@
     "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
     "accent": "bg-rose-500/20 text-rose-300",
     "tag": "ROMA",
-    "hasOV": true,
+    "hasOV": false,
     "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
     "screenings": [
       {
@@ -2518,10 +2635,6 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           },
           {
-            "time": "22:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
             "time": "22:55",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           }
@@ -2532,7 +2645,6 @@
           "17:50",
           "19:45",
           "21:00",
-          "22:45",
           "22:55"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
@@ -2541,21 +2653,31 @@
         "city": "Roma",
         "cinema": "Fce Cinema Majestic",
         "zone": "Roma",
-        "isOV": true,
-        "language": "V.O. · Sub ITA",
+        "isOV": false,
+        "language": "Italiano",
         "showtimes": [
           {
-            "time": "21:30",
+            "time": "12:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           },
           {
-            "time": "23:25",
+            "time": "14:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          },
+          {
+            "time": "19:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          },
+          {
+            "time": "21:25",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
-          "21:30",
-          "23:25"
+          "12:20",
+          "14:15",
+          "19:30",
+          "21:25"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
       },
@@ -2589,6 +2711,14 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "15:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          },
+          {
+            "time": "16:55",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          },
+          {
             "time": "21:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
           },
@@ -2598,6 +2728,8 @@
           }
         ],
         "times": [
+          "15:00",
+          "16:55",
           "21:40",
           "23:35"
         ],
@@ -2633,6 +2765,22 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "13:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "14:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "16:05",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
             "time": "16:50",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
@@ -2653,22 +2801,21 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "22:40",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
-            "time": "23:30",
+            "time": "23:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
+          "11:50",
+          "13:45",
+          "14:10",
+          "16:05",
           "16:50",
           "18:45",
           "20:10",
           "22:05",
           "22:10",
-          "22:40",
-          "23:30"
+          "23:40"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -2679,6 +2826,22 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
+          {
+            "time": "11:05",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "13:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "15:35",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
           {
             "time": "16:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
@@ -2705,6 +2868,10 @@
           }
         ],
         "times": [
+          "11:05",
+          "13:00",
+          "13:40",
+          "15:35",
           "16:10",
           "18:00",
           "18:05",
@@ -2951,17 +3118,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:15",
+            "time": "20:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
           },
           {
-            "time": "19:05",
+            "time": "22:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
           }
         ],
         "times": [
-          "17:15",
-          "19:05"
+          "20:30",
+          "22:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
       }
@@ -2988,12 +3155,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "19:15",
+            "time": "16:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
           }
         ],
         "times": [
-          "19:15"
+          "16:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
       }
@@ -3020,12 +3187,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "21:00",
+            "time": "18:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
           }
         ],
         "times": [
-          "21:00"
+          "18:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5831"
       }
@@ -3069,14 +3236,78 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "15:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "17:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          }
+        ],
+        "times": [
+          "11:15",
+          "13:00",
+          "15:00",
+          "17:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+      },
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "15:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
           }
         ],
         "times": [
           "15:00"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Porta Di Roma",
+        "zone": "Bufalotta",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "10:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "11:55",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "13:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "15:25",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          }
+        ],
+        "times": [
+          "10:10",
+          "11:55",
+          "13:40",
+          "15:25"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       }
     ]
   },
@@ -3155,17 +3386,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "14:50",
+            "time": "10:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "19:30",
+            "time": "14:50",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "14:50",
-          "19:30"
+          "10:30",
+          "14:50"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -3177,11 +3408,21 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "14:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
             "time": "19:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
+          "11:10",
+          "14:20",
           "19:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
@@ -3323,6 +3564,28 @@
           "17:40"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Porta Di Roma",
+        "zone": "Bufalotta",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "13:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "14:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          }
+        ],
+        "times": [
+          "13:10",
+          "14:50"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       }
     ]
   },
@@ -3406,12 +3669,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "19:50",
+            "time": "14:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "19:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "19:50"
+          "14:00",
+          "19:45"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -3423,12 +3691,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "19:50",
+            "time": "14:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
-          "19:50"
+          "14:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       }
@@ -3482,6 +3750,14 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "15:25",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           },
@@ -3491,6 +3767,8 @@
           }
         ],
         "times": [
+          "11:15",
+          "13:00",
           "15:25",
           "17:30"
         ],
@@ -3553,11 +3831,19 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:30",
+            "time": "10:35",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "16:30",
+            "time": "13:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "15:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "16:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
@@ -3570,8 +3856,10 @@
           }
         ],
         "times": [
-          "15:30",
-          "16:30",
+          "10:35",
+          "13:50",
+          "15:40",
+          "16:40",
           "17:30",
           "18:40"
         ],
@@ -3685,28 +3973,6 @@
       },
       {
         "city": "Roma",
-        "cinema": "Savoy",
-        "zone": "Salario",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "21:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
-          },
-          {
-            "time": "22:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
-          }
-        ],
-        "times": [
-          "21:00",
-          "22:55"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
-      },
-      {
-        "city": "Roma",
         "cinema": "Trianon",
         "zone": "Appio",
         "isOV": false,
@@ -3719,16 +3985,11 @@
           {
             "time": "22:05",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
-          },
-          {
-            "time": "22:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
           }
         ],
         "times": [
           "20:10",
-          "22:05",
-          "22:30"
+          "22:05"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
       }
@@ -3939,18 +4200,13 @@
           {
             "time": "22:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "22:40",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           }
         ],
         "times": [
           "17:20",
           "19:20",
           "20:00",
-          "22:00",
-          "22:40"
+          "22:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
       },
@@ -3962,17 +4218,17 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:50",
+            "time": "14:55",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           },
           {
-            "time": "18:50",
+            "time": "16:55",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
-          "16:50",
-          "18:50"
+          "14:55",
+          "16:55"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
       },
@@ -4063,12 +4319,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "19:00",
+            "time": "21:15",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
           }
         ],
         "times": [
-          "19:00"
+          "21:15"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
       }
@@ -4095,12 +4351,12 @@
         "language": "V.O. · Sub ITA",
         "showtimes": [
           {
-            "time": "19:15",
+            "time": "14:35",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
-          "19:15"
+          "14:35"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
       }
@@ -4184,11 +4440,21 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "15:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
+          "11:15",
+          "13:00",
           "15:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
@@ -4327,11 +4593,21 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "15:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
+          "11:15",
+          "13:00",
           "15:10"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
@@ -4359,27 +4635,37 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:25",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "12:55",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "13:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
+            "time": "14:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "15:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           },
           {
             "time": "17:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "17:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "19:05",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
+          "11:25",
+          "12:55",
+          "13:00",
+          "14:30",
           "15:30",
-          "17:00",
-          "17:35",
-          "19:05"
+          "17:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
       },
@@ -4391,11 +4677,11 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:00",
+            "time": "11:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "16:30",
+            "time": "12:50",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
@@ -4411,42 +4697,22 @@
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "20:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
             "time": "21:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
-            "time": "22:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
-            "time": "22:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
             "time": "22:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
-            "time": "23:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "15:00",
-          "16:30",
+          "11:20",
+          "12:50",
           "17:20",
           "18:50",
           "19:40",
-          "20:30",
           "21:10",
-          "22:00",
-          "22:20",
-          "22:40",
-          "23:50"
+          "22:40"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -4457,6 +4723,14 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
+          {
+            "time": "11:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "12:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
           {
             "time": "15:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
@@ -4487,6 +4761,8 @@
           }
         ],
         "times": [
+          "11:20",
+          "12:50",
           "15:10",
           "16:40",
           "17:20",
@@ -4505,6 +4781,22 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "10:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "12:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "13:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "15:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
             "time": "16:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           },
@@ -4514,6 +4806,10 @@
           }
         ],
         "times": [
+          "10:50",
+          "12:20",
+          "13:50",
+          "15:20",
           "16:10",
           "17:40"
         ],
@@ -4542,11 +4838,16 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "12:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+          },
+          {
             "time": "21:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
+          "12:00",
           "21:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
@@ -4574,6 +4875,14 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/6131"
+          },
+          {
+            "time": "14:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/6131"
+          },
+          {
             "time": "16:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/6131"
           },
@@ -4587,6 +4896,8 @@
           }
         ],
         "times": [
+          "11:00",
+          "14:15",
           "16:45",
           "19:15",
           "21:45"
@@ -4597,7 +4908,7 @@
   },
   {
     "id": 46,
-    "title": "A History Of Violence 4K",
+    "title": "Naza",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -4605,23 +4916,28 @@
     "gradient": "from-[#162942] via-[#101824] to-[#0a0a0c]",
     "accent": "bg-sky-500/20 text-sky-300",
     "tag": "ROMA",
-    "hasOV": true,
+    "hasOV": false,
     "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
     "screenings": [
       {
         "city": "Roma",
         "cinema": "Parrot Cinema",
         "zone": "Roma",
-        "isOV": true,
-        "language": "V.O. · Sub ITA",
+        "isOV": false,
+        "language": "Italiano",
         "showtimes": [
           {
-            "time": "23:30",
+            "time": "19:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7440"
+          },
+          {
+            "time": "20:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7440"
           }
         ],
         "times": [
-          "23:30"
+          "19:00",
+          "20:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7440"
       }
@@ -4629,7 +4945,7 @@
   },
   {
     "id": 47,
-    "title": "Naza",
+    "title": "Strade Perdute (Lost Highway) 4K",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -4648,17 +4964,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "21:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7440"
-          },
-          {
-            "time": "22:20",
+            "time": "21:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7440"
           }
         ],
         "times": [
-          "21:00",
-          "22:20"
+          "21:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7440"
       }
@@ -4666,7 +4977,317 @@
   },
   {
     "id": 48,
+    "title": "Il Re Dei Re. La Più Grande Storia",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#17332b] via-[#101c19] to-[#0a0a0c]",
+    "accent": "bg-emerald-500/20 text-emerald-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "15:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          }
+        ],
+        "times": [
+          "15:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Porta Di Roma",
+        "zone": "Bufalotta",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "11:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "14:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "17:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          }
+        ],
+        "times": [
+          "11:30",
+          "14:30",
+          "17:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "11:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "14:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "17:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "11:40",
+          "14:30",
+          "17:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "10:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "14:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "16:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "10:10",
+          "14:30",
+          "16:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Spider-Man:(Brand New) Brand New",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#3a2818] via-[#1c1613] to-[#0a0a0c]",
+    "accent": "bg-amber-500/20 text-amber-300",
+    "tag": "ROMA",
+    "hasOV": true,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Porta Di Roma",
+        "zone": "Bufalotta",
+        "isOV": true,
+        "language": "V.O. · Sub ITA",
+        "showtimes": [
+          {
+            "time": "11:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          }
+        ],
+        "times": [
+          "11:40"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": true,
+        "language": "V.O. · Sub ITA",
+        "showtimes": [
+          {
+            "time": "12:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "12:10"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      }
+    ]
+  },
+  {
+    "id": 50,
     "title": "Xl) Spider-Man: (Brand New) Brand New",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#162942] via-[#101824] to-[#0a0a0c]",
+    "accent": "bg-sky-500/20 text-sky-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Porta Di Roma",
+        "zone": "Bufalotta",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "10:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "14:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "17:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "21:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          }
+        ],
+        "times": [
+          "10:50",
+          "14:20",
+          "17:50",
+          "21:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "10:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "14:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "17:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "19:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "21:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "10:50",
+          "14:20",
+          "17:50",
+          "19:10",
+          "21:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "11:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "14:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "21:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "11:20",
+          "14:40",
+          "21:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Hunger Games: L'Alba Sulla Miet. Imax",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
+    "accent": "bg-rose-500/20 text-rose-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Porta Di Roma",
+        "zone": "Bufalotta",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "14:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "21:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          }
+        ],
+        "times": [
+          "14:40",
+          "21:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Il Gruffalò + La Strega Autism Friendly",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -4685,17 +5306,12 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-          },
-          {
-            "time": "21:20",
+            "time": "11:05",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "17:50",
-          "21:20"
+          "11:05"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       },
@@ -4707,47 +5323,20 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
-          },
-          {
-            "time": "19:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
-          },
-          {
-            "time": "21:20",
+            "time": "11:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
-          "17:50",
-          "19:10",
-          "21:20"
+          "11:10"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Uci Luxe Maximo",
-        "zone": "Trieste / Salario",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "21:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
-          }
-        ],
-        "times": [
-          "21:20"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
     ]
   },
   {
-    "id": 49,
-    "title": "Hunger Games: L'Alba Sulla Miet. Imax",
+    "id": 53,
+    "title": "Il Gruffalò + La Strega Rossella",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -4766,20 +5355,54 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "21:00",
+            "time": "11:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "21:00"
+          "11:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "11:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "11:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "11:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "11:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
     ]
   },
   {
-    "id": 50,
-    "title": "Il Re Dei Re. La Più Grande Storia",
+    "id": 54,
+    "title": "Le Nuove Disavventure Di Cliff B. Imax",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -4798,37 +5421,35 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:00",
+            "time": "11:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "13:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "18:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
+          },
+          {
+            "time": "20:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "17:00"
+          "11:10",
+          "13:30",
+          "18:00",
+          "20:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Uci Cinemas Romaest",
-        "zone": "Lunghezza",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "17:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
-          }
-        ],
-        "times": [
-          "17:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       }
     ]
   },
   {
-    "id": 51,
-    "title": "Le Nuove Disavventure Di Cliff B. Imax",
+    "id": 55,
+    "title": "Shrek - 25Th Ann. Autism Friendly",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -4847,24 +5468,24 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "18:00",
+            "time": "15:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           },
           {
-            "time": "20:20",
+            "time": "16:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
           }
         ],
         "times": [
-          "18:00",
-          "20:20"
+          "15:00",
+          "16:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5119"
       }
     ]
   },
   {
-    "id": 52,
+    "id": 56,
     "title": "Sala Xl) Hexe: Il Regno Delle Streghe",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
@@ -4884,11 +5505,21 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "10:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "13:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
             "time": "16:10",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
+          "10:40",
+          "13:30",
           "16:10"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
@@ -4896,7 +5527,7 @@
     ]
   },
   {
-    "id": 53,
+    "id": 57,
     "title": "Xl) Scrooge E Gli Spiriti Del Natale",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
@@ -4928,7 +5559,7 @@
     ]
   },
   {
-    "id": 54,
+    "id": 58,
     "title": "Hunger Games: L'Alba Sulla Miet. Isens",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
@@ -4948,6 +5579,10 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "10:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
             "time": "15:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           },
@@ -4961,6 +5596,7 @@
           }
         ],
         "times": [
+          "10:30",
           "15:00",
           "18:20",
           "21:50"
@@ -4992,7 +5628,7 @@
     ]
   },
   {
-    "id": 55,
+    "id": 59,
     "title": "Xl) Hunger Games:L'Alba Sulla Mietitura",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
@@ -5024,7 +5660,7 @@
     ]
   },
   {
-    "id": 56,
+    "id": 60,
     "title": "Hexe: Il Regno Delle Streghe Sala Isens",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
@@ -5044,11 +5680,21 @@
         "language": "Italiano",
         "showtimes": [
           {
+            "time": "11:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "14:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
             "time": "17:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
           }
         ],
         "times": [
+          "11:00",
+          "14:20",
           "17:20"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
