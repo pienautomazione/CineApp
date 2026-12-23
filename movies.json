@@ -14,27 +14,43 @@
     "screenings": [
       {
         "city": "Roma",
+        "cinema": "Atlantic",
+        "zone": "Tuscolana",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          },
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          },
+          {
+            "time": "22:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          },
+          {
+            "time": "23:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          }
+        ],
+        "times": [
+          "20:30",
+          "21:30",
+          "22:40",
+          "23:15"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+      },
+      {
+        "city": "Roma",
         "cinema": "Broadway",
         "zone": "Prenestina",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "17:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "20:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
           {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
@@ -45,10 +61,6 @@
           }
         ],
         "times": [
-          "15:00",
-          "17:50",
-          "18:00",
-          "20:50",
           "21:00",
           "23:50"
         ],
@@ -62,31 +74,7 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "18:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "18:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "19:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "20:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
             "time": "21:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "22:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
           },
           {
@@ -95,13 +83,7 @@
           }
         ],
         "times": [
-          "16:00",
-          "18:10",
-          "18:45",
-          "19:15",
-          "20:55",
           "21:30",
-          "22:00",
           "22:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
@@ -136,14 +118,6 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          },
-          {
-            "time": "20:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          },
-          {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
           },
@@ -153,8 +127,6 @@
           }
         ],
         "times": [
-          "18:00",
-          "20:45",
           "21:00",
           "23:45"
         ],
@@ -168,23 +140,7 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "18:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "18:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
             "time": "20:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "21:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
           },
           {
@@ -197,79 +153,11 @@
           }
         ],
         "times": [
-          "15:30",
-          "18:15",
-          "18:45",
           "20:30",
-          "21:30",
           "22:00",
           "23:15"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Fce Cinema Majestic",
-        "zone": "Roma",
-        "isOV": true,
-        "language": "V.O. · Sub ITA",
-        "showtimes": [
-          {
-            "time": "15:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-          },
-          {
-            "time": "18:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-          }
-        ],
-        "times": [
-          "15:20",
-          "18:10"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Al Fellini",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "17:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "18:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "20:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "21:25",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "23:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          }
-        ],
-        "times": [
-          "15:15",
-          "17:45",
-          "18:20",
-          "20:50",
-          "21:25",
-          "23:55"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
       },
       {
         "city": "Roma",
@@ -278,18 +166,6 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "15:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "20:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
           {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
@@ -300,13 +176,152 @@
           }
         ],
         "times": [
-          "15:15",
-          "18:00",
-          "20:45",
           "21:00",
           "23:45"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Savoy",
+        "zone": "Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          }
+        ],
+        "times": [
+          "21:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+      },
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          }
+        ],
+        "times": [
+          "21:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Trianon",
+        "zone": "Appio",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          },
+          {
+            "time": "22:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          },
+          {
+            "time": "23:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          }
+        ],
+        "times": [
+          "20:30",
+          "22:00",
+          "23:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": true,
+        "language": "V.O. · Sub ITA",
+        "showtimes": [
+          {
+            "time": "20:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "23:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "20:40",
+          "23:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "21:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "23:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "23:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "21:00",
+          "21:50",
+          "23:10",
+          "23:50"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "22:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "23:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "20:40",
+          "22:20",
+          "23:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
     ]
   },
@@ -325,27 +340,38 @@
     "screenings": [
       {
         "city": "Roma",
+        "cinema": "Atlantic",
+        "zone": "Tuscolana",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          },
+          {
+            "time": "22:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          },
+          {
+            "time": "23:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          }
+        ],
+        "times": [
+          "20:40",
+          "22:20",
+          "23:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+      },
+      {
+        "city": "Roma",
         "cinema": "Broadway",
         "zone": "Prenestina",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "15:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "17:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "18:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "20:40",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
           {
             "time": "20:45",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
@@ -356,10 +382,6 @@
           }
         ],
         "times": [
-          "15:20",
-          "17:50",
-          "18:10",
-          "20:40",
           "20:45",
           "23:15"
         ],
@@ -373,40 +395,135 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "18:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "19:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "21:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
             "time": "22:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
           }
         ],
         "times": [
-          "16:00",
-          "18:30",
-          "19:00",
-          "21:30",
           "22:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Savoy",
+        "zone": "Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          },
+          {
+            "time": "23:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          }
+        ],
+        "times": [
+          "21:15",
+          "23:45"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+      },
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          }
+        ],
+        "times": [
+          "21:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Trianon",
+        "zone": "Appio",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          }
+        ],
+        "times": [
+          "21:45"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "22:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "22:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "23:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "20:20",
+          "22:10",
+          "22:40",
+          "23:40"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "22:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "23:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "21:00",
+          "22:30",
+          "23:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
     ]
   },
   {
     "id": 3,
-    "title": "Hexe - Il Regno Delle Streghe",
+    "title": "Hunger Games - L'Alba Sulla Mietitura",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -419,20 +536,37 @@
     "screenings": [
       {
         "city": "Roma",
-        "cinema": "Broadway",
-        "zone": "Prenestina",
+        "cinema": "Atlantic",
+        "zone": "Tuscolana",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "14:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
+            "time": "21:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
           }
         ],
         "times": [
-          "14:55"
+          "21:00"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Adriano",
+        "zone": "Prati",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
+          }
+        ],
+        "times": [
+          "20:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
       }
     ]
   },
@@ -451,27 +585,33 @@
     "screenings": [
       {
         "city": "Roma",
+        "cinema": "Atlantic",
+        "zone": "Tuscolana",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          },
+          {
+            "time": "22:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          }
+        ],
+        "times": [
+          "20:00",
+          "22:15"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+      },
+      {
+        "city": "Roma",
         "cinema": "Broadway",
         "zone": "Prenestina",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "16:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "19:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "19:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
-          {
-            "time": "21:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
-          },
           {
             "time": "21:35",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5307"
@@ -482,10 +622,6 @@
           }
         ],
         "times": [
-          "16:55",
-          "19:10",
-          "19:15",
-          "21:30",
           "21:35",
           "23:50"
         ],
@@ -499,22 +635,6 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "18:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "18:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "20:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
             "time": "21:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
           },
@@ -524,10 +644,6 @@
           }
         ],
         "times": [
-          "16:00",
-          "18:15",
-          "18:30",
-          "20:45",
           "21:30",
           "23:45"
         ],
@@ -540,22 +656,6 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "15:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "20:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
           {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
@@ -570,10 +670,6 @@
           }
         ],
         "times": [
-          "15:15",
-          "17:30",
-          "18:00",
-          "20:15",
           "21:00",
           "22:30",
           "23:15"
@@ -588,31 +684,11 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          },
-          {
-            "time": "17:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          },
-          {
-            "time": "19:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          },
-          {
-            "time": "21:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          },
-          {
             "time": "22:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
           }
         ],
         "times": [
-          "15:00",
-          "17:15",
-          "19:30",
-          "21:45",
           "22:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
@@ -625,30 +701,6 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "17:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "18:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "18:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "20:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
-            "time": "20:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
-          },
-          {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
           },
@@ -658,12 +710,6 @@
           }
         ],
         "times": [
-          "16:00",
-          "17:45",
-          "18:15",
-          "18:30",
-          "20:00",
-          "20:45",
           "21:00",
           "23:15"
         ],
@@ -677,66 +723,14 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-          },
-          {
-            "time": "18:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-          },
-          {
             "time": "21:25",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
           }
         ],
         "times": [
-          "15:10",
-          "18:35",
           "21:25"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Al Fellini",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "18:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "18:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "20:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "21:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "23:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          }
-        ],
-        "times": [
-          "16:00",
-          "18:15",
-          "18:30",
-          "20:45",
-          "21:00",
-          "23:15"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
       },
       {
         "city": "Roma",
@@ -745,22 +739,6 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "15:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "16:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "17:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "19:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
           {
             "time": "20:15",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
@@ -771,20 +749,126 @@
           }
         ],
         "times": [
-          "15:15",
-          "16:30",
-          "17:45",
-          "19:00",
           "20:15",
           "21:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Savoy",
+        "zone": "Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          },
+          {
+            "time": "23:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          }
+        ],
+        "times": [
+          "21:30",
+          "23:45"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+      },
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          },
+          {
+            "time": "23:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          }
+        ],
+        "times": [
+          "21:30",
+          "23:45"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Trianon",
+        "zone": "Appio",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:15",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          },
+          {
+            "time": "23:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          }
+        ],
+        "times": [
+          "21:15",
+          "23:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "23:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "21:30",
+          "23:45"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "23:45",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "21:30",
+          "23:45"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
       }
     ]
   },
   {
     "id": 5,
-    "title": "Avengers: Doomsday 3D",
+    "title": "Succederà Questa Notte",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -797,19 +881,94 @@
     "screenings": [
       {
         "city": "Roma",
+        "cinema": "Atlantic",
+        "zone": "Tuscolana",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:10",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+          }
+        ],
+        "times": [
+          "20:10"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5305"
+      },
+      {
+        "city": "Roma",
         "cinema": "Cineferonia",
         "zone": "Fiano Romano",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:30",
+            "time": "20:20",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
+          }
+        ],
+        "times": [
+          "20:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Nuovo Sacher",
+        "zone": "Trastevere",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
           {
-            "time": "20:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
+          }
+        ],
+        "times": [
+          "21:30"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Trianon",
+        "zone": "Appio",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+          }
+        ],
+        "times": [
+          "20:00"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5279"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Avengers: Doomsday 3D",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#162942] via-[#101824] to-[#0a0a0c]",
+    "accent": "bg-sky-500/20 text-sky-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Cineferonia",
+        "zone": "Fiano Romano",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
           {
             "time": "21:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
@@ -820,8 +979,6 @@
           }
         ],
         "times": [
-          "17:30",
-          "20:15",
           "21:00",
           "23:45"
         ],
@@ -830,14 +987,14 @@
     ]
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "I Swear - È Più Forte Di Me",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
     "posterUrl": "",
-    "gradient": "from-[#162942] via-[#101824] to-[#0a0a0c]",
-    "accent": "bg-sky-500/20 text-sky-300",
+    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
+    "accent": "bg-rose-500/20 text-rose-300",
     "tag": "ROMA",
     "hasOV": false,
     "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
@@ -858,124 +1015,6 @@
           "22:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-      }
-    ]
-  },
-  {
-    "id": 7,
-    "title": "Succederà Questa Notte",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
-    "accent": "bg-rose-500/20 text-rose-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Cineferonia",
-        "zone": "Fiano Romano",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "18:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          },
-          {
-            "time": "20:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-          }
-        ],
-        "times": [
-          "16:00",
-          "18:10",
-          "20:20"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5404"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Cinemancini",
-        "zone": "Roma",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          }
-        ],
-        "times": [
-          "15:30"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Al Fellini",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "17:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "19:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          },
-          {
-            "time": "21:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          }
-        ],
-        "times": [
-          "17:20",
-          "19:10",
-          "21:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Nuovo Sacher",
-        "zone": "Trastevere",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
-          },
-          {
-            "time": "17:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
-          },
-          {
-            "time": "19:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
-          },
-          {
-            "time": "21:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
-          }
-        ],
-        "times": [
-          "15:00",
-          "17:10",
-          "19:20",
-          "21:30"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5476"
       }
     ]
   },
@@ -1000,39 +1039,7 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "18:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "19:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "20:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
             "time": "21:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "22:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           },
           {
@@ -1041,15 +1048,7 @@
           }
         ],
         "times": [
-          "15:00",
-          "16:00",
-          "17:45",
-          "18:00",
-          "18:45",
-          "19:15",
-          "20:45",
           "21:30",
-          "22:00",
           "22:30"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
@@ -1077,14 +1076,6 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "19:45",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
             "time": "20:30",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           },
@@ -1094,8 +1085,6 @@
           }
         ],
         "times": [
-          "17:00",
-          "19:45",
           "20:30",
           "23:15"
         ],
@@ -1105,7 +1094,7 @@
   },
   {
     "id": 10,
-    "title": "Dio Ride",
+    "title": "Dune Parte 3",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1124,71 +1113,6 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          }
-        ],
-        "times": [
-          "15:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "19:25",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "19:25"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      }
-    ]
-  },
-  {
-    "id": 11,
-    "title": "Dune Parte 3",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
-    "accent": "bg-rose-500/20 text-rose-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Adriano",
-        "zone": "Prati",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:50",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "20:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
             "time": "20:40",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           },
@@ -1206,10 +1130,6 @@
           }
         ],
         "times": [
-          "15:00",
-          "17:30",
-          "17:50",
-          "20:20",
           "20:40",
           "21:30",
           "22:30",
@@ -1220,14 +1140,14 @@
     ]
   },
   {
-    "id": 12,
+    "id": 11,
     "title": "Exit 8",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
     "posterUrl": "",
-    "gradient": "from-[#17332b] via-[#101c19] to-[#0a0a0c]",
-    "accent": "bg-emerald-500/20 text-emerald-300",
+    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
+    "accent": "bg-rose-500/20 text-rose-300",
     "tag": "ROMA",
     "hasOV": false,
     "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
@@ -1252,180 +1172,8 @@
     ]
   },
   {
-    "id": 13,
-    "title": "Hexe: Il Regno Delle Streghe",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3a2818] via-[#1c1613] to-[#0a0a0c]",
-    "accent": "bg-amber-500/20 text-amber-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Adriano",
-        "zone": "Prati",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          }
-        ],
-        "times": [
-          "15:30",
-          "18:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Al Fellini",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-          }
-        ],
-        "times": [
-          "15:20"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5802"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "15:30",
-          "17:30"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      }
-    ]
-  },
-  {
-    "id": 14,
-    "title": "Hunger Games - L'Alba Sulla Mietitura",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#162942] via-[#101824] to-[#0a0a0c]",
-    "accent": "bg-sky-500/20 text-sky-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Adriano",
-        "zone": "Prati",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "20:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          }
-        ],
-        "times": [
-          "16:00",
-          "20:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-      }
-    ]
-  },
-  {
-    "id": 15,
-    "title": "Il Rumore Delle Cose Nuove",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
-    "accent": "bg-rose-500/20 text-rose-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Adriano",
-        "zone": "Prati",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "19:25",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          }
-        ],
-        "times": [
-          "17:30",
-          "19:25"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "19:25",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "21:20",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "19:25",
-          "21:20"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      }
-    ]
-  },
-  {
-    "id": 16,
-    "title": "La Notte Delle Fragole",
+    "id": 12,
+    "title": "Scrooge E Gli Spiriti Del Natale",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1444,47 +1192,71 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "18:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "19:30",
+            "time": "20:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           }
         ],
         "times": [
-          "15:00",
-          "18:00",
-          "19:30"
+          "20:00"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
       },
       {
         "city": "Roma",
-        "cinema": "Doria",
-        "zone": "Prati",
+        "cinema": "Madison Cinemas",
+        "zone": "San Paolo",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "16:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
+            "time": "21:35",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
-          "16:00"
+          "21:35"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5285"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+      },
+      {
+        "city": "Roma",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+          }
+        ],
+        "times": [
+          "21:40"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "21:40"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       }
     ]
   },
   {
-    "id": 17,
-    "title": "Scrooge E Gli Spiriti Del Natale",
+    "id": 13,
+    "title": "Ti Presento I Fotter",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1502,86 +1274,6 @@
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
-          {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "20:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          }
-        ],
-        "times": [
-          "15:00",
-          "17:30",
-          "20:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "17:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "21:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "17:15",
-          "21:35"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      }
-    ]
-  },
-  {
-    "id": 18,
-    "title": "Ti Presento I Fotter",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#162942] via-[#101824] to-[#0a0a0c]",
-    "accent": "bg-sky-500/20 text-sky-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Adriano",
-        "zone": "Prati",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "16:55",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "19:25",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
           {
             "time": "20:00",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
@@ -1592,10 +1284,6 @@
           }
         ],
         "times": [
-          "15:00",
-          "16:55",
-          "17:30",
-          "19:25",
           "20:00",
           "21:55"
         ],
@@ -1604,141 +1292,8 @@
     ]
   },
   {
-    "id": 19,
+    "id": 14,
     "title": "Wild Horse Nine",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
-    "accent": "bg-rose-500/20 text-rose-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Adriano",
-        "zone": "Prati",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "15:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "17:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "20:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          },
-          {
-            "time": "22:00",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-          }
-        ],
-        "times": [
-          "15:00",
-          "17:00",
-          "20:00",
-          "22:00"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
-      },
-      {
-        "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "19:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "21:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "19:30",
-          "21:30"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      }
-    ]
-  },
-  {
-    "id": 20,
-    "title": "Il Re Dei Re - La Più Grande Storia Mai",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#17332b] via-[#101c19] to-[#0a0a0c]",
-    "accent": "bg-emerald-500/20 text-emerald-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Cinemancini",
-        "zone": "Roma",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-          }
-        ],
-        "times": [
-          "17:30"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5657"
-      }
-    ]
-  },
-  {
-    "id": 21,
-    "title": "Atmos - Avengers: Doomsday",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3a2818] via-[#1c1613] to-[#0a0a0c]",
-    "accent": "bg-amber-500/20 text-amber-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Fce Cinema Majestic",
-        "zone": "Roma",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "21:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-          }
-        ],
-        "times": [
-          "21:35"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
-      }
-    ]
-  },
-  {
-    "id": 22,
-    "title": "Atmos - Dune Parte Tre",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1751,37 +1306,69 @@
     "screenings": [
       {
         "city": "Roma",
-        "cinema": "Fce Cinema Majestic",
-        "zone": "Roma",
+        "cinema": "Adriano",
+        "zone": "Prati",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "18:10",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+            "time": "20:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           },
           {
-            "time": "20:40",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+            "time": "22:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
           }
         ],
         "times": [
-          "18:10",
-          "20:40"
+          "20:00",
+          "22:00"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5304"
       }
     ]
   },
   {
-    "id": 23,
-    "title": "Club Kid",
+    "id": 15,
+    "title": "Atmos - Avengers: Doomsday",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
     "posterUrl": "",
     "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
     "accent": "bg-rose-500/20 text-rose-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Fce Cinema Majestic",
+        "zone": "Roma",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:35",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+          }
+        ],
+        "times": [
+          "21:35"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/7395"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Club Kid",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#17332b] via-[#101c19] to-[#0a0a0c]",
+    "accent": "bg-emerald-500/20 text-emerald-300",
     "tag": "ROMA",
     "hasOV": false,
     "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
@@ -1806,14 +1393,14 @@
     ]
   },
   {
-    "id": 24,
+    "id": 17,
     "title": "Dune- Parte Tre",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
     "posterUrl": "",
-    "gradient": "from-[#17332b] via-[#101c19] to-[#0a0a0c]",
-    "accent": "bg-emerald-500/20 text-emerald-300",
+    "gradient": "from-[#3a2818] via-[#1c1613] to-[#0a0a0c]",
+    "accent": "bg-amber-500/20 text-amber-300",
     "tag": "ROMA",
     "hasOV": false,
     "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
@@ -1843,55 +1430,8 @@
     ]
   },
   {
-    "id": 25,
+    "id": 18,
     "title": "E Andata Cosi",
-    "genre": "In Sala · Oggi",
-    "duration": "Oggi",
-    "rating": "★",
-    "posterUrl": "",
-    "gradient": "from-[#3a2818] via-[#1c1613] to-[#0a0a0c]",
-    "accent": "bg-amber-500/20 text-amber-300",
-    "tag": "ROMA",
-    "hasOV": false,
-    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
-    "screenings": [
-      {
-        "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
-        "isOV": false,
-        "language": "Italiano",
-        "showtimes": [
-          {
-            "time": "17:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "19:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "21:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "23:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          }
-        ],
-        "times": [
-          "17:15",
-          "19:15",
-          "21:35",
-          "23:35"
-        ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-      }
-    ]
-  },
-  {
-    "id": 26,
-    "title": "Il Fuoco Che Ti Porti Dentro",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1910,30 +1450,25 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:30",
+            "time": "21:35",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           },
           {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "19:30",
+            "time": "23:35",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
-          "15:30",
-          "17:30",
-          "19:30"
+          "21:35",
+          "23:35"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
       }
     ]
   },
   {
-    "id": 27,
-    "title": "Il Gatto Col Cappello",
+    "id": 19,
+    "title": "Succedera Questa Notte",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1952,20 +1487,20 @@
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:30",
+            "time": "21:35",
             "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
           }
         ],
         "times": [
-          "15:30"
+          "21:35"
         ],
         "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
       }
     ]
   },
   {
-    "id": 28,
-    "title": "Look Back",
+    "id": 20,
+    "title": "È Andata Così",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -1978,26 +1513,31 @@
     "screenings": [
       {
         "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
+        "cinema": "Savoy",
+        "zone": "Salario",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+            "time": "21:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
+          },
+          {
+            "time": "23:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
           }
         ],
         "times": [
-          "15:30"
+          "21:00",
+          "23:00"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5283"
       }
     ]
   },
   {
-    "id": 29,
-    "title": "Se Domani Non Torno",
+    "id": 21,
+    "title": "Il Mio Nemico Immaginario",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -2010,26 +1550,26 @@
     "screenings": [
       {
         "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
+        "cinema": "The Screen Roma Ottavia",
+        "zone": "Roma",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "15:15",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+            "time": "21:30",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
           }
         ],
         "times": [
-          "15:15"
+          "21:30"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5859"
       }
     ]
   },
   {
-    "id": 30,
-    "title": "Succedera Questa Notte",
+    "id": 22,
+    "title": "Sala Xl) Avengers: Doomsday",
     "genre": "In Sala · Oggi",
     "duration": "Oggi",
     "rating": "★",
@@ -2042,30 +1582,170 @@
     "screenings": [
       {
         "city": "Roma",
-        "cinema": "Madison Cinemas",
-        "zone": "San Paolo",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
         "isOV": false,
         "language": "Italiano",
         "showtimes": [
           {
-            "time": "17:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "19:30",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
-          },
-          {
-            "time": "21:35",
-            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+            "time": "22:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
           }
         ],
         "times": [
-          "17:30",
-          "19:30",
-          "21:35"
+          "22:20"
         ],
-        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5192"
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Sala Xl) Avengers: Doomsday Infinity",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#3d1a24] via-[#1f1216] to-[#0a0a0c]",
+    "accent": "bg-rose-500/20 text-rose-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "22:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          },
+          {
+            "time": "23:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "20:00",
+          "22:50",
+          "23:50"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "21:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Avengers: Doomsday Infinity Sala Isens",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#17332b] via-[#101c19] to-[#0a0a0c]",
+    "accent": "bg-emerald-500/20 text-emerald-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "21:20",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "21:20"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+      },
+      {
+        "city": "Roma",
+        "cinema": "Uci Luxe Maximo",
+        "zone": "Trieste / Salario",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "20:00",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "22:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          },
+          {
+            "time": "23:50",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+          }
+        ],
+        "times": [
+          "20:00",
+          "22:50",
+          "23:50"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Un Talento Per Il Crimine",
+    "genre": "In Sala · Oggi",
+    "duration": "Oggi",
+    "rating": "★",
+    "posterUrl": "",
+    "gradient": "from-[#3a2818] via-[#1c1613] to-[#0a0a0c]",
+    "accent": "bg-amber-500/20 text-amber-300",
+    "tag": "ROMA",
+    "hasOV": false,
+    "synopsis": "Biglietteria ufficiale. Tocca un orario per prenotare.",
+    "screenings": [
+      {
+        "city": "Roma",
+        "cinema": "Uci Cinemas Romaest",
+        "zone": "Lunghezza",
+        "isOV": false,
+        "language": "Italiano",
+        "showtimes": [
+          {
+            "time": "22:40",
+            "url": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
+          }
+        ],
+        "times": [
+          "22:40"
+        ],
+        "bookingUrl": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
       }
     ]
   }
